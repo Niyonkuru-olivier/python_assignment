@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 def read_and_modify_file():
     try:
         # Ask the user for a filename
